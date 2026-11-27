@@ -233,7 +233,7 @@ font-weight: 700;
 }
 
 
-@media(max-width:500px){
+@media(max-width:550px){
   body{
     width: 375px;
    margin: 0;
